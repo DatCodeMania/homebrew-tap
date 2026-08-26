@@ -3,15 +3,15 @@ cask "discord-delete" do
   version "1.0.7"
 
   on_macos do
-    on_intel do
-      sha256 "67ef0b61550d53367dcde20e6974e48296ced914abaa8698532bf49d540aec51"
-      url "https://github.com/DatCodeMania/discord-delete/releases/download/v#{version}/discord-delete_#{version}_darwin_amd64.zip"
-      rename "discord-delete_1.0.7_darwin_amd64/discord-delete", "discord-delete"
-    end
     on_arm do
-      sha256 "b44d3b541e7c722c5983b913e3954c4228dec2febb8b97bf12983075b8569830"
+      sha256 "28442d56024dacc59bccb3449e9235e36751199266ac25c2aa105f7775e97b32"
       url "https://github.com/DatCodeMania/discord-delete/releases/download/v#{version}/discord-delete_#{version}_darwin_arm64.zip"
       rename "discord-delete_1.0.7_darwin_arm64/discord-delete", "discord-delete"
+    end
+    on_intel do
+      sha256 "aa7a473e2224df025ab29ba695c319757f9f23071bdb1826dcf671878424df03"
+      url "https://github.com/DatCodeMania/discord-delete/releases/download/v#{version}/discord-delete_#{version}_darwin_amd64.zip"
+      rename "discord-delete_1.0.7_darwin_amd64/discord-delete", "discord-delete"
     end
   end
 
@@ -32,5 +32,4 @@ cask "discord-delete" do
   end
 
   # No zap stanza required
-
 end
